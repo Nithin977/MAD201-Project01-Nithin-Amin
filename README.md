@@ -75,5 +75,3 @@ dependencies:
 - State management: `setState`
 - Navigation: `Navigator.push`, `Navigator.pop`
 
----
-Made for grading rubric alignment: Functionality, Code Quality, UI/UX, GitHub Workflow, Documentation.
